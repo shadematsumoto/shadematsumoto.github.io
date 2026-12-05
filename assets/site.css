@@ -53,11 +53,16 @@
 html {
   color-scheme: light dark;
   font-size: 15px;
+  scroll-behavior: smooth;
 }
 
 body {
   margin: 0;
-  background: var(--bg);
+  background-color: var(--bg);
+  background-image:
+    linear-gradient(var(--grid) 1px, transparent 1px),
+    linear-gradient(90deg, var(--grid) 1px, transparent 1px);
+  background-size: 24px 24px;
   color: var(--text);
   font-family: "SM Mono", ui-monospace, Menlo, Consolas, monospace;
   line-height: 1.6;
@@ -289,6 +294,108 @@ button:hover {
   color: var(--bg);
 }
 
+/* homepage: sticky section nav */
+.topnav {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  border-bottom: 1px solid var(--border);
+  background: var(--bg);
+}
+
+.topnav-inner {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem 2ch;
+  max-width: 90ch;
+  margin: 0 auto;
+  padding: 0.7rem 2rem;
+}
+
+.topnav a {
+  color: var(--muted);
+  font-size: 0.93rem;
+  text-decoration: none;
+}
+
+.topnav a:hover {
+  color: var(--link);
+}
+
+.topnav .home {
+  margin-right: auto;
+  color: var(--heading);
+  font-weight: 600;
+}
+
+/* homepage: header with photo */
+.hero {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: start;
+  column-gap: 4ch;
+}
+
+.avatar {
+  width: 140px;
+  height: 140px;
+  border: 1px solid var(--border);
+  border-radius: 50%;
+  object-fit: cover;
+  background: var(--box);
+}
+
+/* homepage: each section is a labeled panel, like a box on a drawing */
+.page > section {
+  position: relative;
+  margin-top: 3.5rem;
+  padding: 2.25rem 2.5ch 2rem;
+  border: 1px solid var(--border);
+  background: var(--bg);
+  scroll-margin-top: 4.5rem;
+}
+
+.page > section > h2 {
+  position: absolute;
+  top: 0;
+  left: 2ch;
+  margin: 0;
+  padding: 0 1ch;
+  transform: translateY(-50%);
+  background: var(--bg);
+  line-height: 1.4;
+}
+
+.page > section > h2 a {
+  position: static;
+  padding-right: 0.5ch;
+}
+
+.page > section .entry,
+.page > section .info div {
+  grid-template-columns: 20ch minmax(0, 1fr);
+}
+
+.page > section .links div {
+  grid-template-columns: 8ch 1fr;
+}
+
+.page > section .entry + .entry {
+  padding-top: 2rem;
+  border-top: 1px dashed var(--border);
+}
+
+.tag {
+  display: inline-block;
+  margin-left: 1ch;
+  padding: 0 1ch;
+  border: 1px solid var(--accent);
+  color: var(--accent);
+  font-size: 0.85rem;
+  font-weight: 400;
+  vertical-align: 1px;
+}
+
 @media (max-width: 700px) {
   .page {
     padding: 2.5rem 1.25rem;
@@ -304,6 +411,46 @@ button:hover {
 
   section {
     margin-top: 3.5rem;
+  }
+
+  .topnav-inner {
+    gap: 0.25rem 2ch;
+    padding: 0.6rem 1.25rem;
+  }
+
+  .topnav .home {
+    width: 100%;
+  }
+
+  .hero {
+    grid-template-columns: 1fr;
+  }
+
+  .avatar {
+    grid-row: 1;
+    width: 96px;
+    height: 96px;
+    margin-bottom: 1.25rem;
+  }
+
+  .page > section {
+    padding: 2rem 1.5ch 1.5rem;
+  }
+
+  .page > section .entry {
+    grid-template-columns: 1fr;
+  }
+
+  .page > section .info div {
+    grid-template-columns: 10ch 1fr;
+  }
+
+  .page > section .skills div {
+    grid-template-columns: 1fr;
+  }
+
+  .tag {
+    margin: 0.25rem 0 0;
   }
 
   .entry {

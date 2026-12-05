@@ -16,36 +16,55 @@
   <meta name="twitter:card" content="summary_large_image">
 </head>
 <body>
-<main class="page">
 
-  <header>
-    <h1>Shade Matsumoto</h1>
-    <p class="intro">
-      I'm a computer science student at the University of Hawaiʻi at Mānoa,
-      graduating in December 2027. I write C++ and Python for simulation,
-      visualization, and data systems, including a physics simulation of a
-      Gemini Observatory telescope (<a href="#demo">watch the demo</a>).
-      I'm looking for software engineering internships for summer 2027.
-    </p>
-    <dl class="info">
-      <div><dt>email</dt><dd><a href="mailto:shadejsm@gmail.com">shadejsm@gmail.com</a></dd></div>
-      <div><dt>github</dt><dd><a href="https://github.com/shadematsumoto">shadematsumoto</a></dd></div>
-      <div><dt>linkedin</dt><dd><a href="https://www.linkedin.com/in/shade-matsumoto">shade-matsumoto</a></dd></div>
-      <div><dt>location</dt><dd>Honolulu, HI</dd></div>
-    </dl>
+<nav class="topnav" aria-label="Sections">
+  <div class="topnav-inner">
+    <a class="home" href="#top">shade matsumoto</a>
+    <a href="#experience">experience</a>
+    <a href="#projects">projects</a>
+    <a href="#awards">awards</a>
+    <a href="#involvement">involvement</a>
+    <a href="#education">education</a>
+    <a href="#skills">skills</a>
+    <a href="#lab">lab</a>
+  </div>
+</nav>
+
+<main class="page" id="top">
+
+  <header class="hero">
+    <div>
+      <h1>Shade Matsumoto</h1>
+      <p class="intro">
+        I'm a computer science student at the University of Hawaiʻi at Mānoa,
+        graduating in December 2027. I write C++ and Python for simulation,
+        visualization, and data systems, including a physics simulation of a
+        Gemini Observatory telescope (<a href="#demo">watch the demo</a>) and
+        District Insight, which took <b>3rd place</b> at HAIC 2026.
+        I'm looking for software engineering internships for summer 2027.
+      </p>
+      <dl class="info">
+        <div><dt>email</dt><dd><a href="mailto:shadejsm@gmail.com">shadejsm@gmail.com</a></dd></div>
+        <div><dt>github</dt><dd><a href="https://github.com/shadematsumoto">shadematsumoto</a></dd></div>
+        <div><dt>linkedin</dt><dd><a href="https://www.linkedin.com/in/shade-matsumoto">shade-matsumoto</a></dd></div>
+        <div><dt>location</dt><dd>Honolulu, HI</dd></div>
+      </dl>
+    </div>
+    <img class="avatar" src="assets/me.jpg" width="256" height="256" alt="Photo of Shade Matsumoto">
   </header>
 
   <section id="experience">
     <h2><a href="#experience">#</a>experience</h2>
 
     <div class="entry">
-      <p class="date">Aug 2026 - now</p>
+      <p class="date">Aug - Dec 2026</p>
       <div>
         <h3>Data Science Intern</h3>
-        <p>U.S. Indo-Pacific Command, Honolulu, HI</p>
+        <p>U.S. Pacific Command (USPACOM), Honolulu, HI</p>
         <ul>
-          <li>Build AI/ML analytics and decision-support tools on large-scale enterprise data.</li>
-          <li>Design data integration pipelines for modernization efforts that improve operational efficiency.</li>
+          <li>Improve a command decision-support dashboard used by <b>40+</b> branches by integrating large-scale enterprise data.</li>
+          <li>Build the enterprise data integration pipelines that feed the dashboard, as part of the command's data modernization effort.</li>
+          <li>Automate analytic reporting with AI/ML tools, saving an estimated <b>15 hours</b> a week across branches.</li>
         </ul>
       </div>
     </div>
@@ -54,10 +73,12 @@
       <p class="date">Jul 2026 - now</p>
       <div>
         <h3>Undergraduate Research Assistant</h3>
-        <p>Laboratory for Advanced Visualization &amp; Applications, UH Mānoa</p>
+        <p>Laboratory for Advanced Visualization &amp; Applications (LAVA), UH Mānoa</p>
         <ul>
           <li>Write C++ software for interactive scientific visualization, turning multidimensional datasets into responsive 2D and 3D views for large-scale and immersive displays.</li>
           <li>Build real-time rendering and data-processing pipelines, tuning memory use, frame performance, and interaction for large research datasets.</li>
+          <li>Turn island elevation data into 3D-printed terrain models, and took apart and rebuilt the lab's 3D printer.</li>
+          <li>Write technical documentation and help the lab's sponsor organizations set up and troubleshoot its software.</li>
         </ul>
       </div>
     </div>
@@ -68,7 +89,7 @@
         <h3>Software Engineering Intern</h3>
         <p>NOIRLab Gemini Observatory, Hilo, HI</p>
         <ul>
-          <li>Built a physics simulation of the telescope's mass-balancing structure in Unreal Engine 5, replacing manual calculation with virtual testing. Estimated to cut part-replacement hours by <b>50%+</b>.</li>
+          <li>Built a physics simulation of the 8.1-meter telescope's mass-balancing structure in Unreal Engine 5, replacing manual calculation with virtual testing. Estimated to cut part-replacement hours by <b>50%+</b>.</li>
           <li>Wrote C++ and Python pipelines on Unreal Engine APIs for object data access and asset imports.</li>
           <li>Tuned Nanite parameters for high-fidelity 3D assemblies, cutting frame latency by <b>15%</b> and VRAM use by <b>30%</b> versus UE5 defaults.</li>
           <li>Built the simulation's real-time interface, prototyping features with the observatory's engineers.</li>
@@ -93,6 +114,47 @@
 
   <section id="projects">
     <h2><a href="#projects">#</a>projects</h2>
+
+    <div class="entry">
+      <p class="date">Nov 2026</p>
+      <div>
+        <h3>District Insight <span class="tag">3rd place, HAIC 2026</span></h3>
+        <p>Team MaukaBros' entry in the Hawaiʻi Annual Innovation Challenge "Know Your District" coding challenge, built with Harrison Gray and Eric Wong. Won 3rd place and <b>$1,000</b>.</p>
+        <ul>
+          <li>Gives residents a sourced profile of any Hawaiʻi House or Senate district and points them to programs they may qualify for.</li>
+          <li>Built on a data pipeline where every number on the page traces back to its source.</li>
+          <li>Interactive ArcGIS map for picking and exploring districts.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="entry">
+      <p class="date">Aug 2026 - now</p>
+      <div>
+        <h3>AI Research Security Testbed</h3>
+        <p>Team project building an MCP-based security testbed for AI research labs, designed to adapt to any lab.</p>
+        <ul>
+          <li>Designing a pipeline that profiles a real lab from public data (repositories, org charts) to model its phishing exposure.</li>
+          <li>Uses that profile to build and validate a synthetic lab, explored through a graph-based front end.</li>
+          <li>Present the team's progress in regular standups.</li>
+        </ul>
+        <dl class="info links">
+          <div><dt>stack</dt><dd>Python, Model Context Protocol (MCP)</dd></div>
+        </dl>
+      </div>
+    </div>
+
+    <div class="entry">
+      <p class="date">2026 - now</p>
+      <div>
+        <h3>Library checkout system</h3>
+        <p>Locally hosted catalog and checkout web app for the Jorge Fernandes Library, a small collection of about <b>2,000</b> books and <b>100</b> journals with 10-20 regular users.</p>
+        <ul>
+          <li>Runs on the library's shared PC with USB barcode scanning for checkouts.</li>
+          <li>Imports the library's real book and journal inventory from CSV exports.</li>
+        </ul>
+      </div>
+    </div>
 
     <div class="entry">
       <p class="date">May 2025</p>
@@ -128,43 +190,51 @@
         </dl>
       </div>
     </div>
-  </section>
-
-  <section id="lab">
-    <h2><a href="#lab">#</a>lab</h2>
-    <dl class="info">
-      <div><dt>sky</dt><dd><a href="lab/sky.html">The stars over Maunakea right now</a></dd></div>
-      <div><dt>pendulum</dt><dd><a href="lab/pendulum.html">Two double pendulums that start almost the same</a></dd></div>
-      <div><dt>boids</dt><dd><a href="lab/boids.html">Flocking from three simple rules</a></dd></div>
-    </dl>
-  </section>
-
-  <section id="education">
-    <h2><a href="#education">#</a>education</h2>
 
     <div class="entry">
-      <p class="date">Aug 2023 - Dec 2027</p>
+      <p class="date">2026</p>
       <div>
-        <h3>University of Hawaiʻi at Mānoa</h3>
-        <p>B.S. in Computer Science, expected December 2027. Minor in Political Science. GPA <b>3.94</b>.</p>
-        <p>Coursework: Operating Systems, Software &amp; Hardware Security, Database Management Systems, Data Structures &amp; Algorithms, Design &amp; Analysis of Algorithms, Systems Programming (C, C++, x86).</p>
+        <h3>HTTP client and server</h3>
+        <p>An HTTP client and server written from scratch for Data Networks (ICS 451).</p>
+        <dl class="info links">
+          <div><dt>github</dt><dd><a href="https://github.com/shadematsumoto/http-client-server">http-client-server</a></dd></div>
+        </dl>
       </div>
     </div>
   </section>
 
-  <section id="skills">
-    <h2><a href="#skills">#</a>skills</h2>
-    <dl class="info skills">
-      <div><dt>languages</dt><dd>C++, Python, Java, C#, TypeScript, JavaScript, C, SQL, Bash</dd></div>
-      <div><dt>frameworks</dt><dd>PyTorch, NumPy, React, Next.js, Node.js, JUnit</dd></div>
-      <div><dt>databases</dt><dd>PostgreSQL, MySQL, Redis</dd></div>
-      <div><dt>devops</dt><dd>Docker, Kubernetes, AWS, Google Cloud, GitHub Actions, CI/CD</dd></div>
-      <div><dt>platforms</dt><dd>Linux, Git, Unreal Engine 5, Gemini Enterprise Agent Platform</dd></div>
-    </dl>
+  <section id="awards">
+    <h2><a href="#awards">#</a>awards</h2>
+
+    <div class="entry">
+      <p class="date">Nov 2026</p>
+      <div>
+        <h3>HAIC 2026 Coding Challenge, 3rd Place</h3>
+        <p>Hawaiʻi Annual Innovation Challenge, the largest hackathon in Hawaiʻi. <b>$1,000</b> prize for District Insight.</p>
+      </div>
+    </div>
+
+    <div class="entry">
+      <p class="date">2026</p>
+      <div>
+        <h3>National Cyber League, Top 30 Nationally</h3>
+        <p>OSINT, log analysis, and web application security.</p>
+      </div>
+    </div>
+
+    <div class="entry">
+      <p class="date">2026</p>
+      <h3>Booz Allen Hamilton Scholarship</h3>
+    </div>
+
+    <div class="entry">
+      <p class="date">2023 - now</p>
+      <h3>Mānoa Academic Merit Scholarship</h3>
+    </div>
   </section>
 
-  <section id="leadership">
-    <h2><a href="#leadership">#</a>leadership</h2>
+  <section id="involvement">
+    <h2><a href="#involvement">#</a>involvement</h2>
 
     <div class="entry">
       <p class="date">Aug 2024 - now</p>
@@ -176,20 +246,56 @@
         </ul>
       </div>
     </div>
+
+    <div class="entry">
+      <p class="date">now</p>
+      <div>
+        <h3>Member, Grey Hats</h3>
+        <p>UH Mānoa's cybersecurity club: workshops and industry talks.</p>
+      </div>
+    </div>
+
+    <div class="entry">
+      <p class="date">Summer 2023</p>
+      <div>
+        <h3>Academy for Hawaiʻi Intelligence</h3>
+        <p>Intelligence fundamentals and national security frameworks.</p>
+      </div>
+    </div>
   </section>
 
-  <section id="awards">
-    <h2><a href="#awards">#</a>awards</h2>
+  <section id="education">
+    <h2><a href="#education">#</a>education</h2>
 
     <div class="entry">
-      <p class="date">2026</p>
-      <h3>Booz Allen Hamilton Scholarship</h3>
+      <p class="date">Aug 2023 - Dec 2027</p>
+      <div>
+        <h3>University of Hawaiʻi at Mānoa</h3>
+        <p>B.S. in Computer Science, expected December 2027. Minor in Political Science. GPA <b>3.94</b>.</p>
+        <p>Coursework: Data Structures &amp; Algorithms, Design &amp; Analysis of Algorithms, Operating Systems, Systems Programming (C, C++, x86), Database Management Systems, Software Engineering, Software Quality Assurance, Software &amp; Hardware Security, Security &amp; Trust, Digital Forensics &amp; Investigations, Data Networks.</p>
+      </div>
     </div>
+  </section>
 
-    <div class="entry">
-      <p class="date">2023 - now</p>
-      <h3>Mānoa Academic Merit Scholarship</h3>
-    </div>
+  <section id="skills">
+    <h2><a href="#skills">#</a>skills</h2>
+    <dl class="info skills">
+      <div><dt>languages</dt><dd>C++, Python, Java, C#, TypeScript, JavaScript, C, SQL, Bash</dd></div>
+      <div><dt>frameworks</dt><dd>PyTorch, NumPy, React, Next.js, Node.js, React Bootstrap, Prisma, JUnit</dd></div>
+      <div><dt>databases</dt><dd>PostgreSQL, MySQL, Redis</dd></div>
+      <div><dt>devops</dt><dd>Docker, Kubernetes, AWS, Google Cloud, Vercel, GitHub Actions, CI/CD</dd></div>
+      <div><dt>platforms</dt><dd>Linux, Git, Unreal Engine 5, Gemini Enterprise Agent Platform, Model Context Protocol</dd></div>
+      <div><dt>security</dt><dd>OSINT, log analysis, web application security</dd></div>
+    </dl>
+  </section>
+
+  <section id="lab">
+    <h2><a href="#lab">#</a>lab</h2>
+    <dl class="info">
+      <div><dt>sky</dt><dd><a href="lab/sky.html">The stars over Maunakea right now</a></dd></div>
+      <div><dt>pendulum</dt><dd><a href="lab/pendulum.html">Two double pendulums that start almost the same</a></dd></div>
+      <div><dt>boids</dt><dd><a href="lab/boids.html">Flocking from three simple rules</a></dd></div>
+    </dl>
   </section>
 
   <footer>
