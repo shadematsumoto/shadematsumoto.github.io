@@ -306,5 +306,21 @@
   </footer>
 
 </main>
+  <script>
+    // shift the colors toward purple as you scroll (see --shift in site.css)
+    (function () {
+      var root = document.documentElement, queued = false;
+      function update() {
+        queued = false;
+        var max = root.scrollHeight - window.innerHeight;
+        var t = max > 0 ? Math.min(1, Math.max(0, window.scrollY / max)) : 0;
+        root.style.setProperty("--shift", t.toFixed(3));
+      }
+      function onScroll() { if (!queued) { queued = true; requestAnimationFrame(update); } }
+      window.addEventListener("scroll", onScroll, { passive: true });
+      window.addEventListener("resize", onScroll);
+      update();
+    })();
+  </script>
 </body>
 </html>
