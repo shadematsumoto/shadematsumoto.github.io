@@ -19,48 +19,47 @@
   font-display: swap;
 }
 
+/* the background runs from a light teal blue at the top of the page to a
+   darker purple blue at the bottom; --shift (0 to 1) is set on scroll by a
+   script in index.html */
 :root {
-  --bg: #fbfcfd;
-  --bg-0: #fbfcfd;
+  --bg-top: #e3f3f4;
+  --bg-bottom: #d2cdee;
+  --box-top: #d2eaec;
+  --box-bottom: #c2b9e6;
+  --bg: var(--bg-top);
+  --box: var(--box-top);
   --text: #1c2b3f;
   --heading: #0e2344;
-  --muted: #5b6b80;
-  --border: #dde3ea;
+  --muted: #4f5f74;
+  --border: #c3d3dc;
   --link: #1f4fb0;
   --accent: #d0501e;
-  --box: #eef2f6;
-  --box-0: #eef2f6;
   --grid: rgba(14, 35, 68, 0.07);
-  /* scroll shift: 0 at the top, 1 at the bottom (set by a script in index.html) */
   --shift: 0;
-  --shift-to: #2e1a57;
-  --shift-max: 16%;
 }
 
 /* dark mode is a blueprint */
 @media (prefers-color-scheme: dark) {
   :root {
-    --bg: #12304f;
-    --bg-0: #12304f;
+    --bg-top: #15506a;
+    --bg-bottom: #170f3f;
+    --box-top: #10435a;
+    --box-bottom: #110a31;
     --text: #d5e1ee;
     --heading: #fff;
-    --muted: #9fb5cd;
-    --border: #2c4d71;
+    --muted: #a5b8d0;
+    --border: #2f5a7c;
     --link: #fff;
     --accent: #ffb070;
-    --box: #0e2842;
-    --box-0: #0e2842;
     --grid: rgba(255, 255, 255, 0.07);
-    --shift-to: #1d0f3d;
-    --shift-max: 45%;
   }
 }
 
-/* the page drifts toward a darker purple as you scroll down */
 @supports (color: color-mix(in oklab, red, blue)) {
   :root {
-    --bg: color-mix(in oklab, var(--bg-0), var(--shift-to) calc(var(--shift) * var(--shift-max)));
-    --box: color-mix(in oklab, var(--box-0), var(--shift-to) calc(var(--shift) * var(--shift-max)));
+    --bg: color-mix(in oklab, var(--bg-top), var(--bg-bottom) calc(var(--shift) * 100%));
+    --box: color-mix(in oklab, var(--box-top), var(--box-bottom) calc(var(--shift) * 100%));
   }
 }
 
