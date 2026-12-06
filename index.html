@@ -37,7 +37,7 @@
       <h1>Shade Matsumoto</h1>
       <p class="intro">
         I'm a computer science student at the University of Hawaiʻi at Mānoa,
-        graduating in December 2027. I write C++ and Python for simulation,
+        graduating in 2027. I write C++ and Python for simulation,
         visualization, and data systems, including a physics simulation of a
         Gemini Observatory telescope (<a href="#demo">watch the demo</a>) and
         District Insight, which took <b>3rd place</b> at HAIC 2026.
@@ -271,10 +271,10 @@
     <h2><a href="#education">#</a>education</h2>
 
     <div class="entry">
-      <p class="date">Aug 2023 - Dec 2027</p>
+      <p class="date">Aug 2023 - 2027</p>
       <div>
         <h3>University of Hawaiʻi at Mānoa</h3>
-        <p>B.S. in Computer Science, expected December 2027. Minor in Political Science. GPA <b>3.94</b>.</p>
+        <p>B.S. in Computer Science, expected 2027. Minor in Political Science. GPA <b>3.94</b>.</p>
         <p>Coursework: Data Structures &amp; Algorithms, Design &amp; Analysis of Algorithms, Operating Systems, Systems Programming (C, C++, x86), Database Management Systems, Software Engineering, Software Quality Assurance, Software &amp; Hardware Security, Security &amp; Trust, Digital Forensics &amp; Investigations, Data Networks.</p>
       </div>
     </div>
@@ -306,5 +306,21 @@
   </footer>
 
 </main>
+  <script>
+    // shift the colors toward purple as you scroll (see --shift in site.css)
+    (function () {
+      var root = document.documentElement, queued = false;
+      function update() {
+        queued = false;
+        var max = root.scrollHeight - window.innerHeight;
+        var t = max > 0 ? Math.min(1, Math.max(0, window.scrollY / max)) : 0;
+        root.style.setProperty("--shift", t.toFixed(3));
+      }
+      function onScroll() { if (!queued) { queued = true; requestAnimationFrame(update); } }
+      window.addEventListener("scroll", onScroll, { passive: true });
+      window.addEventListener("resize", onScroll);
+      update();
+    })();
+  </script>
 </body>
 </html>

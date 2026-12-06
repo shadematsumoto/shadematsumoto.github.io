@@ -21,6 +21,7 @@
 
 :root {
   --bg: #fbfcfd;
+  --bg-0: #fbfcfd;
   --text: #1c2b3f;
   --heading: #0e2344;
   --muted: #5b6b80;
@@ -28,13 +29,19 @@
   --link: #1f4fb0;
   --accent: #d0501e;
   --box: #eef2f6;
+  --box-0: #eef2f6;
   --grid: rgba(14, 35, 68, 0.07);
+  /* scroll shift: 0 at the top, 1 at the bottom (set by a script in index.html) */
+  --shift: 0;
+  --shift-to: #2e1a57;
+  --shift-max: 16%;
 }
 
 /* dark mode is a blueprint */
 @media (prefers-color-scheme: dark) {
   :root {
     --bg: #12304f;
+    --bg-0: #12304f;
     --text: #d5e1ee;
     --heading: #fff;
     --muted: #9fb5cd;
@@ -42,7 +49,18 @@
     --link: #fff;
     --accent: #ffb070;
     --box: #0e2842;
+    --box-0: #0e2842;
     --grid: rgba(255, 255, 255, 0.07);
+    --shift-to: #1d0f3d;
+    --shift-max: 45%;
+  }
+}
+
+/* the page drifts toward a darker purple as you scroll down */
+@supports (color: color-mix(in oklab, red, blue)) {
+  :root {
+    --bg: color-mix(in oklab, var(--bg-0), var(--shift-to) calc(var(--shift) * var(--shift-max)));
+    --box: color-mix(in oklab, var(--box-0), var(--shift-to) calc(var(--shift) * var(--shift-max)));
   }
 }
 
